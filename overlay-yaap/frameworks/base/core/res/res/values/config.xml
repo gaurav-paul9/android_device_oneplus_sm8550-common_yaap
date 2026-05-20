@@ -28,4 +28,6 @@
         <item>com.android.touch.gestures.KeyHandler</item>
     </string-array>
 
+    <!-- Path to fast charging status file to detect whether an oem fast charger is active -->
+    <string name="config_oem_charger_path">/sys/class/oplus_chg/battery/fast_charge</string>
 </resources>
